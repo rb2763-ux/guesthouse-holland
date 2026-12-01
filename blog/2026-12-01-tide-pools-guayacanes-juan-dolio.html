@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Google tag (gtag.js) - loads only after cookie consent -->
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        function ghhLoadGA() {
+            if (window.ghhGALoaded) return;
+            window.ghhGALoaded = true;
+            var s = document.createElement('script');
+            s.async = true;
+            s.src = 'https://www.googletagmanager.com/gtag/js?id=G-C5XC4KSB7N';
+            document.head.appendChild(s);
+            gtag('js', new Date());
+            gtag('config', 'G-C5XC4KSB7N');
+        }
+        try { if (localStorage.getItem('cookieConsent') === 'accepted') ghhLoadGA(); } catch (e) {}
+    </script>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Walking the Tide Pools: Juan Dolio's Rocky Shore at Low Tide | Guest House Holland</title>
+    <meta name="description" content="Dre's guide to the rocky tide pools between Juan Dolio and Guayacanes - when to go, what actually lives in them, and why most guests walk right past this stretch of coast.">
+    <link rel="icon" type="image/x-icon" href="/favicon.ico">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #1a5f7a;
+            --secondary: #c9a227;
+            --dark: #1a1a1a;
+            --light: #f8f8f8;
+            --text: #333;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            color: var(--text);
+            line-height: 1.8;
+        }
+
+        nav {
+            position: fixed;
+            width: 100%;
+            padding: 1.5rem 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            z-index: 1000;
+            background: white;
+            box-shadow: 0 2px 20px rgba(0,0,0,0.1);
+        }
+
+        .logo {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.4rem;
+            color: var(--primary);
+            text-decoration: none;
+        }
+
+        .nav-links a {
+            margin-left: 2rem;
+            text-decoration: none;
+            color: var(--dark);
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+
+        .nav-links a:hover { color: var(--primary); }
+
+        .article-hero {
+            padding-top: 100px;
+            min-height: 60vh;
+            background: linear-gradient(rgba(0,0,0,0.45), rgba(0,0,0,0.45)),
+                        url('https://images.unsplash.com/photo-1518509562904-e7ef99cdcc86?w=1400') center/cover;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: white;
+        }
+
+        @media (max-width: 768px) {
+            .article-hero { padding-top: 120px; }
+            .nav-links { display: none; }
+        }
+
+        .hero-content { max-width: 800px; padding: 2rem; }
+
+        .article-tag {
+            display: inline-block;
+            background: #b45309;
+            color: white;
+            padding: 0.4rem 1.2rem;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 1.5rem;
+        }
+
+        .hero-content h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 2.6rem;
+            margin-bottom: 1rem;
+            line-height: 1.2;
+        }
+
+        .hero-meta { font-size: 0.95rem; opacity: 0.85; }
+
+        .article-body {
+            max-width: 800px;
+            margin: 4rem auto;
+            padding: 0 2rem;
+        }
+
+        .article-body h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.8rem;
+            color: var(--primary);
+            margin: 2.5rem 0 1rem;
+        }
+
+        .article-body p {
+            margin-bottom: 1.5rem;
+            font-size: 1.05rem;
+        }
+
+        .highlight-box {
+            background: var(--light);
+            border-left: 4px solid var(--secondary);
+            padding: 1.5rem 2rem;
+            margin: 2rem 0;
+            border-radius: 0 8px 8px 0;
+        }
+
+        .highlight-box p { margin: 0; font-style: italic; color: #555; }
+
+        .tip-box {
+            background: #e8f4f8;
+            border-left: 4px solid var(--primary);
+            padding: 1.5rem 2rem;
+            margin: 2rem 0;
+            border-radius: 0 8px 8px 0;
+        }
+
+        .tip-box strong { color: var(--primary); display: block; margin-bottom: 0.5rem; }
+
+        .author-box {
+            display: flex;
+            align-items: center;
+            gap: 1.5rem;
+            background: var(--light);
+            padding: 2rem;
+            border-radius: 12px;
+            margin: 3rem 0;
+        }
+
+        .author-avatar {
+            width: 80px;
+            height: 80px;
+            border-radius: 50%;
+            object-fit: cover;
+            flex-shrink: 0;
+        }
+
+        .author-info h4 {
+            font-family: 'Playfair Display', serif;
+            color: var(--primary);
+            margin-bottom: 0.3rem;
+        }
+
+        .cta-block {
+            background: #2c1654;
+            color: white;
+            padding: 3rem 2rem;
+            border-radius: 12px;
+            text-align: center;
+            margin: 3rem 0;
+        }
+
+        .cta-block h3 {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.8rem;
+            margin-bottom: 1rem;
+        }
+
+        .cta-block p { margin-bottom: 1.5rem; opacity: 0.9; }
+
+        .cta-btn {
+            display: inline-block;
+            background: var(--secondary);
+            color: white;
+            padding: 1rem 2.5rem;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: transform 0.2s;
+        }
+
+        .cta-btn:hover { transform: translateY(-2px); }
+
+        footer {
+            background: var(--dark);
+            color: white;
+            text-align: center;
+            padding: 2rem;
+            font-size: 0.9rem;
+            opacity: 0.8;
+        }
+
+        #cookie-banner {
+            position: fixed;
+            bottom: 0; left: 0; right: 0;
+            background: rgba(26,26,26,0.97);
+            color: white;
+            padding: 1rem 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            z-index: 9999;
+            font-size: 0.9rem;
+            gap: 1rem;
+            flex-wrap: wrap;
+        }
+
+        #cookie-banner a { color: var(--secondary); }
+
+        #cookie-accept {
+            background: var(--secondary);
+            color: white;
+            border: none;
+            padding: 0.6rem 1.5rem;
+            border-radius: 4px;
+            cursor: pointer;
+            font-weight: 600;
+            white-space: nowrap;
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <a href="/" class="logo">Guest House Holland</a>
+        <div class="nav-links">
+            <a href="/">Home</a>
+            <a href="/#about">About Dre</a>
+            <a href="/tours.html">Tours</a>
+            <a href="/blog.html">Blog</a>
+            <a href="/contact.html">Contact</a>
+        </div>
+    </nav>
+
+    <section class="article-hero">
+        <div class="hero-content">
+            <span class="article-tag">🌿 Nature & Local Life</span>
+            <h1>Walking the Tide Pools: Juan Dolio's Rocky Shore at Low Tide</h1>
+            <p class="hero-meta">By Dre · December 1, 2026 · 4 min read</p>
+        </div>
+    </section>
+
+    <article class="article-body">
+
+        <div class="author-box">
+            <img src="/images/andre-profile.jpg" alt="Dre" class="author-avatar">
+            <div class="author-info">
+                <h4 style="font-size:1.1rem;">Dre — <span style="color:#27ae60;font-weight:700;">🌿 ECO-Tourguide #001</span></h4>
+                <p>Most guests walk past this at full tide and never know it's there. Twice a day the water drops and this coast shows you a completely different place - I still go look most mornings I'm free, and I still find something I didn't expect.</p>
+            </div>
+        </div>
+
+        <p>Juan Dolio and Guayacanes sit behind a fringing reef that runs close to shore, which is exactly why the swimming here is so calm compared to the open beaches further east. What most visitors don't realize is that the same shallow limestone shelf that calms the water also turns into a different world at low tide - a flat, rocky stretch dotted with pools, left behind as the sea retreats a hundred meters or more. Walk it right and you'll see more marine life in twenty minutes than most people see all week on a snorkeling trip.</p>
+
+        <h2>Why This Stretch of Coast Looks Different</h2>
+
+        <p>The rock itself is old reef and beachrock, flat enough to walk on but sharp enough that you shouldn't do it barefoot. At high tide it's fully underwater and invisible, which is why most guests never notice it's there at all - they only know the sandy beach in front of their hotel. Drop the tide low enough, usually twice a day, and the shelf breaks the surface in a long, uneven apron running parallel to the shore, cut through with channels and shallow basins that stay full of water even after the sea has pulled back.</p>
+
+        <h2>What You'll Actually Find in the Pools</h2>
+
+        <p>Nothing exotic, and that's the point. You'll find small chitons and nerite snails clamped to the rock, hermit crabs working their way between pools, the occasional long-spined sea urchin tucked into a crevice, and little striped fish - gobies and juvenile damselfish mostly - trapped in the deeper pools until the tide comes back for them. Every so often you'll find a small octopus pressed flat against the rock, nearly invisible until it moves. None of this is rare or special to Juan Dolio specifically - it's what a healthy limestone shore looks like anywhere in the Caribbean - but almost nobody staying on this coast ever sees it, because nobody tells them to look down instead of out at the water.</p>
+
+        <div class="tip-box">
+            <strong>💡 Dre's Tip:</strong>
+            Wear real shoes, not sandals - the rock is uneven and the sea urchins are the one thing out there that can actually ruin your week. Go in the hour or two around the lowest point of the tide, which shifts by about forty minutes each day, and check a tide table or ask at your hotel desk rather than guessing. Move slowly and look into the pools rather than across them; most of what's interesting is sitting still, not swimming past you.
+        </div>
+
+        <h2>The Best Time and Tide to Go</h2>
+
+        <p>Early morning is best, both for light and for comfort - the rock holds heat fast once the sun is properly up, and by midday it's not pleasant to be walking on in anything but thick soles. A falling tide in the first couple of hours after sunrise gives you the widest exposed shelf with the least crowding, since this isn't an organized activity anyone sells you, which means you'll likely have long stretches of it to yourself. Bring water and sun protection even for a short walk; there's no shade out there at all.</p>
+
+        <div class="highlight-box">
+            <p>"I don't sell this as a tour because it doesn't need one - it's free, it's right in front of where most of our guests are already staying, and all it takes is checking the tide and putting on the right shoes. That's probably why almost nobody does it." — Dre</p>
+        </div>
+
+        <h2>Dre's Honest Take</h2>
+
+        <p>This isn't a big-ticket excursion and I'd never dress it up as one. It's a quiet, free hour that most people staying on this coast could easily fit in before breakfast, and almost none of them do, because nobody mentions it's there. If you've already done the boat trips and the beach days and you want one more morning that costs nothing and shows you something genuinely different about this coastline, this is it. Just respect the rock and whatever's living on it - step carefully, don't pry anything loose to look at it, and put it back exactly where you found it.</p>
+
+        <div class="cta-block">
+            <h3>Not Sure Where to Start?</h3>
+            <p>Ask Dre where the shelf is widest near you and what the tide's doing this week.</p>
+            <a href="/contact.html" class="cta-btn">Ask Dre →</a>
+        </div>
+
+    </article>
+
+    <footer>
+        <p>© 2026 Guest House Holland · Juan Dolio, Dominican Republic · <a href="/blog.html" style="color: var(--secondary);">Back to Blog</a></p>
+    </footer>
+
+    <div id="cookie-banner" style="display: none;">
+        <span>We use cookies for anonymous visitor statistics (Google Analytics), only with your consent. <a href="/privacy.html" style="color: inherit; text-decoration: underline;">Privacy Policy</a></span>
+        <span style="white-space: nowrap;">
+            <button id="cookie-accept" onclick="ghhConsent('accepted')">Accept</button>
+            <button id="cookie-reject" onclick="ghhConsent('rejected')" style="background: transparent; color: inherit; border: 1px solid currentColor; margin-left: 0.5rem; padding: 0.5rem 1.25rem; border-radius: 4px; font-weight: 600; font-size: 0.9rem; cursor: pointer;">Reject</button>
+        </span>
+    </div>
+    <script>
+        function ghhConsent(v) {
+            try { localStorage.setItem('cookieConsent', v); } catch (e) {}
+            document.getElementById('cookie-banner').style.display = 'none';
+            if (v === 'accepted') ghhLoadGA();
+        }
+        try {
+            if (!localStorage.getItem('cookieConsent')) document.getElementById('cookie-banner').style.display = '';
+        } catch (e) { document.getElementById('cookie-banner').style.display = ''; }
+    </script>
+
+</body>
+</html>
