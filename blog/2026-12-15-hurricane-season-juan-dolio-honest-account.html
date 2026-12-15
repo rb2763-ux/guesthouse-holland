@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Google tag (gtag.js) - loads only after cookie consent -->
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        function ghhLoadGA() {
+            if (window.ghhGALoaded) return;
+            window.ghhGALoaded = true;
+            var s = document.createElement('script');
+            s.async = true;
+            s.src = 'https://www.googletagmanager.com/gtag/js?id=G-C5XC4KSB7N';
+            document.head.appendChild(s);
+            gtag('js', new Date());
+            gtag('config', 'G-C5XC4KSB7N');
+        }
+        try { if (localStorage.getItem('cookieConsent') === 'accepted') ghhLoadGA(); } catch (e) {}
+    </script>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hurricane Season in Juan Dolio: What Living Through It Is Really Like | Guest House Holland</title>
+    <meta name="description" content="Hurricane season just ended. Dre's honest account of what June through November actually looks like in Juan Dolio, how often a real storm hits, and what guests booking next season should actually know.">
+    <link rel="icon" type="image/x-icon" href="/favicon.ico">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #1a5f7a;
+            --secondary: #c9a227;
+            --dark: #1a1a1a;
+            --light: #f8f8f8;
+            --text: #333;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            color: var(--text);
+            line-height: 1.8;
+        }
+
+        nav {
+            position: fixed;
+            width: 100%;
+            padding: 1.5rem 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            z-index: 1000;
+            background: white;
+            box-shadow: 0 2px 20px rgba(0,0,0,0.1);
+        }
+
+        .logo {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.4rem;
+            color: var(--primary);
+            text-decoration: none;
+        }
+
+        .nav-links a {
+            margin-left: 2rem;
+            text-decoration: none;
+            color: var(--dark);
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+
+        .nav-links a:hover { color: var(--primary); }
+
+        .article-hero {
+            padding-top: 100px;
+            min-height: 60vh;
+            background: linear-gradient(rgba(0,0,0,0.45), rgba(0,0,0,0.45)),
+                        url('https://images.unsplash.com/photo-1586348943529-beaae6c28db9?w=1400') center/cover;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: white;
+        }
+
+        @media (max-width: 768px) {
+            .article-hero { padding-top: 120px; }
+            .nav-links { display: none; }
+        }
+
+        .hero-content { max-width: 800px; padding: 2rem; }
+
+        .article-tag {
+            display: inline-block;
+            background: #b45309;
+            color: white;
+            padding: 0.4rem 1.2rem;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 1.5rem;
+        }
+
+        .hero-content h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 2.6rem;
+            margin-bottom: 1rem;
+            line-height: 1.2;
+        }
+
+        .hero-meta { font-size: 0.95rem; opacity: 0.85; }
+
+        .article-body {
+            max-width: 800px;
+            margin: 4rem auto;
+            padding: 0 2rem;
+        }
+
+        .article-body h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.8rem;
+            color: var(--primary);
+            margin: 2.5rem 0 1rem;
+        }
+
+        .article-body p {
+            margin-bottom: 1.5rem;
+            font-size: 1.05rem;
+        }
+
+        .highlight-box {
+            background: var(--light);
+            border-left: 4px solid var(--secondary);
+            padding: 1.5rem 2rem;
+            margin: 2rem 0;
+            border-radius: 0 8px 8px 0;
+        }
+
+        .highlight-box p { margin: 0; font-style: italic; color: #555; }
+
+        .tip-box {
+            background: #e8f4f8;
+            border-left: 4px solid var(--primary);
+            padding: 1.5rem 2rem;
+            margin: 2rem 0;
+            border-radius: 0 8px 8px 0;
+        }
+
+        .tip-box strong { color: var(--primary); display: block; margin-bottom: 0.5rem; }
+
+        .author-box {
+            display: flex;
+            align-items: center;
+            gap: 1.5rem;
+            background: var(--light);
+            padding: 2rem;
+            border-radius: 12px;
+            margin: 3rem 0;
+        }
+
+        .author-avatar {
+            width: 80px;
+            height: 80px;
+            border-radius: 50%;
+            object-fit: cover;
+            flex-shrink: 0;
+        }
+
+        .author-info h4 {
+            font-family: 'Playfair Display', serif;
+            color: var(--primary);
+            margin-bottom: 0.3rem;
+        }
+
+        .cta-block {
+            background: #2c1654;
+            color: white;
+            padding: 3rem 2rem;
+            border-radius: 12px;
+            text-align: center;
+            margin: 3rem 0;
+        }
+
+        .cta-block h3 {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.8rem;
+            margin-bottom: 1rem;
+        }
+
+        .cta-block p { margin-bottom: 1.5rem; opacity: 0.9; }
+
+        .cta-btn {
+            display: inline-block;
+            background: var(--secondary);
+            color: white;
+            padding: 1rem 2.5rem;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: transform 0.2s;
+        }
+
+        .cta-btn:hover { transform: translateY(-2px); }
+
+        footer {
+            background: var(--dark);
+            color: white;
+            text-align: center;
+            padding: 2rem;
+            font-size: 0.9rem;
+            opacity: 0.8;
+        }
+
+        #cookie-banner {
+            position: fixed;
+            bottom: 0; left: 0; right: 0;
+            background: rgba(26,26,26,0.97);
+            color: white;
+            padding: 1rem 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            z-index: 9999;
+            font-size: 0.9rem;
+            gap: 1rem;
+            flex-wrap: wrap;
+        }
+
+        #cookie-banner a { color: var(--secondary); }
+
+        #cookie-accept {
+            background: var(--secondary);
+            color: white;
+            border: none;
+            padding: 0.6rem 1.5rem;
+            border-radius: 4px;
+            cursor: pointer;
+            font-weight: 600;
+            white-space: nowrap;
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <a href="/" class="logo">Guest House Holland</a>
+        <div class="nav-links">
+            <a href="/">Home</a>
+            <a href="/#about">About Dre</a>
+            <a href="/tours.html">Tours</a>
+            <a href="/blog.html">Blog</a>
+            <a href="/contact.html">Contact</a>
+        </div>
+    </nav>
+
+    <section class="article-hero">
+        <div class="hero-content">
+            <span class="article-tag">🌴 Practical Tips</span>
+            <h1>Hurricane Season in Juan Dolio: What Living Through It Is Really Like</h1>
+            <p class="hero-meta">By Dre · December 15, 2026 · 5 min read</p>
+        </div>
+    </section>
+
+    <article class="article-body">
+
+        <div class="author-box">
+            <img src="/images/andre-profile.jpg" alt="Dre" class="author-avatar">
+            <div class="author-info">
+                <h4 style="font-size:1.1rem;">Dre — <span style="color:#27ae60;font-weight:700;">🌿 ECO-Tourguide #001</span></h4>
+                <p>Hurricane season just closed out at the end of November, and like every year, most of it was sunshine with a few wet afternoons. I'd rather tell you the boring truth than the version that makes a good headline.</p>
+            </div>
+        </div>
+
+        <p>Every year around June, I get the same messages from guests looking at dates for later in the year: is it safe to book during hurricane season? It's a fair question, and the honest answer doesn't fit in a sentence, which is exactly why I rarely trust the short version myself. Having spent more than thirty Junes through Novembers on this coast, here's what the season actually looks like from the ground, not from a weather map.</p>
+
+        <h2>What the Season Actually Is</h2>
+
+        <p>The official Atlantic hurricane season runs from June 1st to November 30th, and the Dominican Republic sits inside that risk zone the whole time. But "hurricane season" and "a hurricane" are two very different things. Most days in July, August, and September in Juan Dolio look like most days in February: hot mornings, a chance of an afternoon downpour that clears in twenty minutes, and a sunset that's usually worth stepping outside for. The season brings more humidity and more of those short, heavy rain showers, but it doesn't mean six months of storms. I'd estimate that in any given year, the overwhelming majority of hurricane season here is just normal Caribbean weather with slightly higher odds of rain.</p>
+
+        <h2>How Often a Real Storm Actually Hits</h2>
+
+        <p>This is the part people want a straight number on, so here it is: a storm that actually makes landfall and causes real damage on this specific stretch of the south coast is not a yearly event. Most years, we watch systems form in the Atlantic, track them for days, and they either stay well offshore, hit Puerto Rico or the northern coast instead, or weaken before they reach us. I've lived through direct hits that mattered - the kind that take down trees, cut power for days, and genuinely worry you - but they're measured in a handful over three decades, not one every season. The south coast, where Juan Dolio sits, also tends to get less of the worst of it compared to the north coast or the Haitian border region, simply because of how most storm tracks move through this part of the Caribbean.</p>
+
+        <div class="tip-box">
+            <strong>💡 Dre's Tip:</strong>
+            If you're booking for hurricane season, check the forecast about a week out, not three months out - that far ahead, nobody actually knows anything, including the agencies that publish the outlooks. Dominican airlines and most hotels have flexible rebooking policies specifically because of this season, so ask about that when you book rather than after a storm is already named.
+        </div>
+
+        <h2>What It's Actually Like When a Storm Does Come Close</h2>
+
+        <p>When a system is tracking anywhere near us, the routine here is calm and practiced, not panicked. Shops sell out of water, batteries, and gas canisters a day or two ahead. Guesthouses and apartments like ours board up or tape windows, move anything loose indoors, and guests get moved to the sturdiest rooms if needed. Dominicans have done this enough times that it's closer to muscle memory than fear. Power and water can go out for anywhere from a few hours to a few days afterward, depending on how hard the storm actually hit, and that's genuinely the part that affects a stay the most - more than wind or rain itself. I keep a generator and extra water on hand for exactly that reason, and I'd ask the same of anywhere you book this time of year.</p>
+
+        <div class="highlight-box">
+            <p>"People picture hurricane season here as something closer to a disaster movie, and most years it's a few extra afternoon showers and one or two days of watching the news a bit more closely. I'm not going to pretend the real storms don't happen, because they have, and I've cleaned up after a few of them myself. But thirty-plus years in, the fear people bring with them is almost always bigger than the season itself turns out to be." — Dre</p>
+        </div>
+
+        <h2>Why the Season Also Has Real Upsides</h2>
+
+        <p>The honest trade-off nobody mentions enough: hurricane season is also the cheapest and quietest time to visit. Flights and apartments drop in price, the beaches are less crowded, and the island itself is genuinely green and lush from the rain - the countryside looks its best in September, in my opinion, even if the forecast makes people nervous about booking it. Guests who come during these months and get lucky, which is most of them, often tell me it was the best value trip they've taken to the DR. That's not a sales pitch, it's just what thirty years of watching bookings and weather side by side has shown me.</p>
+
+        <h2>Dre's Honest Take</h2>
+
+        <p>I'm not going to tell you hurricane season is nothing to think about, because a real storm is genuinely serious when it happens, and I respect anyone who plans around that. But I'd rather you book with accurate odds than with the vague dread that keeps a lot of travelers away from some genuinely good months here. Watch the week-out forecast if you're already planning to travel, pick accommodation that takes it seriously, and don't let a six-month label scare you off a trip that, most years, turns out to be exactly like any other week in the Dominican Republic - just a little greener, a little cheaper, and with better sunsets than usual.</p>
+
+        <div class="cta-block">
+            <h3>Not Sure Where to Start?</h3>
+            <p>Ask Dre about booking during hurricane season and what to expect.</p>
+            <a href="/contact.html" class="cta-btn">Ask Dre →</a>
+        </div>
+
+    </article>
+
+    <footer>
+        <p>© 2026 Guest House Holland · Juan Dolio, Dominican Republic · <a href="/blog.html" style="color: var(--secondary);">Back to Blog</a></p>
+    </footer>
+
+    <div id="cookie-banner" style="display: none;">
+        <span>We use cookies for anonymous visitor statistics (Google Analytics), only with your consent. <a href="/privacy.html" style="color: inherit; text-decoration: underline;">Privacy Policy</a></span>
+        <span style="white-space: nowrap;">
+            <button id="cookie-accept" onclick="ghhConsent('accepted')">Accept</button>
+            <button id="cookie-reject" onclick="ghhConsent('rejected')" style="background: transparent; color: inherit; border: 1px solid currentColor; margin-left: 0.5rem; padding: 0.5rem 1.25rem; border-radius: 4px; font-weight: 600; font-size: 0.9rem; cursor: pointer;">Reject</button>
+        </span>
+    </div>
+    <script>
+        function ghhConsent(v) {
+            try { localStorage.setItem('cookieConsent', v); } catch (e) {}
+            document.getElementById('cookie-banner').style.display = 'none';
+            if (v === 'accepted') ghhLoadGA();
+        }
+        try {
+            if (!localStorage.getItem('cookieConsent')) document.getElementById('cookie-banner').style.display = '';
+        } catch (e) { document.getElementById('cookie-banner').style.display = ''; }
+    </script>
+
+</body>
+</html>
