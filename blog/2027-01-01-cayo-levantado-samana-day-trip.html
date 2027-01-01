@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Google tag (gtag.js) - loads only after cookie consent -->
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        function ghhLoadGA() {
+            if (window.ghhGALoaded) return;
+            window.ghhGALoaded = true;
+            var s = document.createElement('script');
+            s.async = true;
+            s.src = 'https://www.googletagmanager.com/gtag/js?id=G-C5XC4KSB7N';
+            document.head.appendChild(s);
+            gtag('js', new Date());
+            gtag('config', 'G-C5XC4KSB7N');
+        }
+        try { if (localStorage.getItem('cookieConsent') === 'accepted') ghhLoadGA(); } catch (e) {}
+    </script>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cayo Levantado: Is the Bacardi Island Day Trip From Juan Dolio Worth It? | Guest House Holland</title>
+    <meta name="description" content="A tiny island off Samana with a famous name and a split reputation. Dre's honest take on Cayo Levantado, how it compares to Saona and Catalina, and whether to add it to a whale watching trip this season.">
+    <link rel="icon" type="image/x-icon" href="/favicon.ico">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #1a5f7a;
+            --secondary: #c9a227;
+            --dark: #1a1a1a;
+            --light: #f8f8f8;
+            --text: #333;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            color: var(--text);
+            line-height: 1.8;
+        }
+
+        nav {
+            position: fixed;
+            width: 100%;
+            padding: 1.5rem 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            z-index: 1000;
+            background: white;
+            box-shadow: 0 2px 20px rgba(0,0,0,0.1);
+        }
+
+        .logo {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.4rem;
+            color: var(--primary);
+            text-decoration: none;
+        }
+
+        .nav-links a {
+            margin-left: 2rem;
+            text-decoration: none;
+            color: var(--dark);
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+
+        .nav-links a:hover { color: var(--primary); }
+
+        .article-hero {
+            padding-top: 100px;
+            min-height: 60vh;
+            background: linear-gradient(rgba(0,0,0,0.45), rgba(0,0,0,0.45)),
+                        url('https://images.unsplash.com/photo-1559128010-7c1ad6e1b6a5?w=1400') center/cover;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: white;
+        }
+
+        @media (max-width: 768px) {
+            .article-hero { padding-top: 120px; }
+            .nav-links { display: none; }
+        }
+
+        .hero-content { max-width: 800px; padding: 2rem; }
+
+        .article-tag {
+            display: inline-block;
+            background: #b45309;
+            color: white;
+            padding: 0.4rem 1.2rem;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 1.5rem;
+        }
+
+        .hero-content h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 2.6rem;
+            margin-bottom: 1rem;
+            line-height: 1.2;
+        }
+
+        .hero-meta { font-size: 0.95rem; opacity: 0.85; }
+
+        .article-body {
+            max-width: 800px;
+            margin: 4rem auto;
+            padding: 0 2rem;
+        }
+
+        .article-body h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.8rem;
+            color: var(--primary);
+            margin: 2.5rem 0 1rem;
+        }
+
+        .article-body p {
+            margin-bottom: 1.5rem;
+            font-size: 1.05rem;
+        }
+
+        .highlight-box {
+            background: var(--light);
+            border-left: 4px solid var(--secondary);
+            padding: 1.5rem 2rem;
+            margin: 2rem 0;
+            border-radius: 0 8px 8px 0;
+        }
+
+        .highlight-box p { margin: 0; font-style: italic; color: #555; }
+
+        .tip-box {
+            background: #e8f4f8;
+            border-left: 4px solid var(--primary);
+            padding: 1.5rem 2rem;
+            margin: 2rem 0;
+            border-radius: 0 8px 8px 0;
+        }
+
+        .tip-box strong { color: var(--primary); display: block; margin-bottom: 0.5rem; }
+
+        .author-box {
+            display: flex;
+            align-items: center;
+            gap: 1.5rem;
+            background: var(--light);
+            padding: 2rem;
+            border-radius: 12px;
+            margin: 3rem 0;
+        }
+
+        .author-avatar {
+            width: 80px;
+            height: 80px;
+            border-radius: 50%;
+            object-fit: cover;
+            flex-shrink: 0;
+        }
+
+        .author-info h4 {
+            font-family: 'Playfair Display', serif;
+            color: var(--primary);
+            margin-bottom: 0.3rem;
+        }
+
+        .cta-block {
+            background: #2c1654;
+            color: white;
+            padding: 3rem 2rem;
+            border-radius: 12px;
+            text-align: center;
+            margin: 3rem 0;
+        }
+
+        .cta-block h3 {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.8rem;
+            margin-bottom: 1rem;
+        }
+
+        .cta-block p { margin-bottom: 1.5rem; opacity: 0.9; }
+
+        .cta-btn {
+            display: inline-block;
+            background: var(--secondary);
+            color: white;
+            padding: 1rem 2.5rem;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: transform 0.2s;
+        }
+
+        .cta-btn:hover { transform: translateY(-2px); }
+
+        footer {
+            background: var(--dark);
+            color: white;
+            text-align: center;
+            padding: 2rem;
+            font-size: 0.9rem;
+            opacity: 0.8;
+        }
+
+        #cookie-banner {
+            position: fixed;
+            bottom: 0; left: 0; right: 0;
+            background: rgba(26,26,26,0.97);
+            color: white;
+            padding: 1rem 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            z-index: 9999;
+            font-size: 0.9rem;
+            gap: 1rem;
+            flex-wrap: wrap;
+        }
+
+        #cookie-banner a { color: var(--secondary); }
+
+        #cookie-accept {
+            background: var(--secondary);
+            color: white;
+            border: none;
+            padding: 0.6rem 1.5rem;
+            border-radius: 4px;
+            cursor: pointer;
+            font-weight: 600;
+            white-space: nowrap;
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <a href="/" class="logo">Guest House Holland</a>
+        <div class="nav-links">
+            <a href="/">Home</a>
+            <a href="/#about">About Dre</a>
+            <a href="/tours.html">Tours</a>
+            <a href="/blog.html">Blog</a>
+            <a href="/contact.html">Contact</a>
+        </div>
+    </nav>
+
+    <section class="article-hero">
+        <div class="hero-content">
+            <span class="article-tag">🏝️ Tours &amp; Day Trips</span>
+            <h1>Cayo Levantado: Is the "Bacardi Island" Day Trip From Juan Dolio Worth It?</h1>
+            <p class="hero-meta">By Dre · January 1, 2027 · 6 min read</p>
+        </div>
+    </section>
+
+    <article class="article-body">
+
+        <div class="author-box">
+            <img src="/images/andre-profile.jpg" alt="Dre" class="author-avatar">
+            <div class="author-info">
+                <h4 style="font-size:1.1rem;">Dre — <span style="color:#27ae60;font-weight:700;">🌿 ECO-Tourguide #001</span></h4>
+                <p>I've written about Saona and about Catalina. Guests keep asking about a third island, the one they saw in an old rum advert, and I've put off writing about it because my honest opinion is more mixed than it is for the other two. Here it is anyway.</p>
+            </div>
+        </div>
+
+        <p>Cayo Levantado sits inside Samaná Bay, a short boat ride from the town of Samaná itself, and most people know it by a nickname rather than its real one: "Bacardi Island," because an old rum commercial was filmed on its beach decades ago. That single advert still does more marketing for this island than anything the tourism board has managed since. Guests ask me about it constantly, usually in the same breath as whale watching, since whale season is exactly what's starting right now, in January, and the two are often sold as a combined day.</p>
+
+        <h2>What It Actually Is</h2>
+
+        <p>It's small. You can walk the whole public beach in under fifteen minutes, which surprises people who expect something closer in size to Saona. Part of the island belongs to a private resort you can't freely wander into, and the rest is a public beach with palm trees, clear water, and a row of vendors and small restaurants set back from the sand. The water is calm, shallow a long way out, and genuinely beautiful - that part of the reputation is earned. What it doesn't have is Saona's space or Catalina's quiet, because everyone who visits is funneled onto the same few hundred meters of public sand at the same few hours of the day.</p>
+
+        <h2>Why the Reviews Are So Mixed</h2>
+
+        <p>I think the gap between people who love it and people who feel let down comes down to expectations set by that rum advert. They picture an empty tropical postcard and arrive to find beach chairs rented out in rows, a lunch spot charging resort prices for a fried fish plate, and a crowd that can feel tight when two or three tour boats land close together. None of that makes it a bad beach. It makes it a beach that needs the right expectations going in - not an abandoned paradise, but a genuinely pretty stop that works best as part of a bigger day rather than as the whole reason for the trip.</p>
+
+        <div class="tip-box">
+            <strong>💡 Dre's Tip:</strong>
+            Bring cash in small pesos for the vendors and the lunch spots - cards are hit or miss, and prices quoted in dollars to a foreigner are rarely the best ones. If you want real quiet, ask your boat operator about arriving first thing in the morning before the bigger tour groups land, or about a sunset departure after most boats have already gone back.
+        </div>
+
+        <h2>Pairing It With Whale Season</h2>
+
+        <p>This is the real reason the island is worth mentioning right now. From January through March, humpback whales fill Samaná Bay, and a good number of operators sell a combined morning: whale watching first, while the water and the whales themselves are calmer, followed by a few hours on Cayo Levantado in the afternoon while everyone dries off and has lunch. It's a long day from Juan Dolio - figure on leaving before sunrise and getting back well after dark - but it uses the drive out to Samaná for two things instead of one, which is the only way I'd personally justify the distance for just an island beach alone.</p>
+
+        <h2>How It Compares to Saona and Catalina</h2>
+
+        <p>If you've read what I wrote about those two, here's the short version for Cayo Levantado: it's smaller than both, busier relative to its size than either, and it doesn't have Saona's natural pool or Catalina's reef snorkeling as a reason to go beyond the beach itself. What it has that they don't is proximity to the whale season and to the town of Samaná, which is a genuinely nice stop on its own with decent seafood and a real malecón. On its own, as a standalone beach day from Juan Dolio, I wouldn't send most guests there over Saona. Combined with whales in season, it earns its place.</p>
+
+        <div class="highlight-box">
+            <p>"People come back either disappointed or delighted, and it's almost always the same island. The difference is whether they came for an empty postcard or for a good afternoon attached to something bigger." — Dre</p>
+        </div>
+
+        <h2>Dre's Honest Take</h2>
+
+        <p>Cayo Levantado is a pretty, small, busy beach with a famous name carrying more weight than the island itself. I won't tell you it's a hidden gem, because it isn't hidden and vendors will remind you of that the moment you step off the boat. But paired with a whale watching morning during these few months of the year, it turns a long drive into a genuinely full day, and that combination is the one I actually recommend to guests who ask me about it this time of year.</p>
+
+        <div class="cta-block">
+            <h3>Not Sure Where to Start?</h3>
+            <p>Ask Dre whether to combine Samaná whale watching with Cayo Levantado this season.</p>
+            <a href="/contact.html" class="cta-btn">Ask Dre →</a>
+        </div>
+
+    </article>
+
+    <footer>
+        <p>© 2027 Guest House Holland · Juan Dolio, Dominican Republic · <a href="/blog.html" style="color: var(--secondary);">Back to Blog</a></p>
+    </footer>
+
+    <div id="cookie-banner" style="display: none;">
+        <span>We use cookies for anonymous visitor statistics (Google Analytics), only with your consent. <a href="/privacy.html" style="color: inherit; text-decoration: underline;">Privacy Policy</a></span>
+        <span style="white-space: nowrap;">
+            <button id="cookie-accept" onclick="ghhConsent('accepted')">Accept</button>
+            <button id="cookie-reject" onclick="ghhConsent('rejected')" style="background: transparent; color: inherit; border: 1px solid currentColor; margin-left: 0.5rem; padding: 0.5rem 1.25rem; border-radius: 4px; font-weight: 600; font-size: 0.9rem; cursor: pointer;">Reject</button>
+        </span>
+    </div>
+    <script>
+        function ghhConsent(v) {
+            try { localStorage.setItem('cookieConsent', v); } catch (e) {}
+            document.getElementById('cookie-banner').style.display = 'none';
+            if (v === 'accepted') ghhLoadGA();
+        }
+        try {
+            if (!localStorage.getItem('cookieConsent')) document.getElementById('cookie-banner').style.display = '';
+        } catch (e) { document.getElementById('cookie-banner').style.display = ''; }
+    </script>
+
+</body>
+</html>
